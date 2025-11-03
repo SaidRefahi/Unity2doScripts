@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d95a16da8c3cf0468272845cafc875b, type: 3}
+  m_Name: Ranged
+  m_EditorClassIdentifier: Assembly-CSharp::RangedAttackSO
+  abilityName: Ataque Normal
+  icon: {fileID: 0}
+  description: 
+  slot: 1
+  projectilePrefab: {fileID: 3318043773415785723, guid: 7b6cc435699a0a949a5aeec089532b58, type: 3}
+  projectileSpeed: 20
+  projectilePoolTag: Projectile_Basic
